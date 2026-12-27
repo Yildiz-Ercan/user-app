@@ -1,26 +1,25 @@
+@use "./styles/app";
+
 :root {
-  --color-text: #24212a;
-  --color-background: #fff;
-  --color-border: #e5e4e7;
-  --color-accent: #7c3aed;
+  --color-page: #f4f6fb;
+  --color-surface: #ffffff;
+  --color-sidebar: #21165e;
+  --color-sidebar-hover: #332675;
+  --color-sidebar-selected: #49398f;
+  --color-primary: #5b4bdb;
+  --color-primary-hover: #4938c4;
+  --color-text: #202033;
+  --color-muted: #6b7280;
+  --color-border: #e4e7ef;
 
   font-family: system-ui, "Segoe UI", Roboto, sans-serif;
   color: var(--color-text);
-  background: var(--color-background);
-  color-scheme: light dark;
+  background: var(--color-page);
+  color-scheme: light;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-text: #e5e7eb;
-    --color-background: #16171d;
-    --color-border: #2e303a;
-    --color-accent: #c084fc;
-  }
 }
 
 *,

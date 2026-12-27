@@ -1,4 +1,4 @@
-import "../styles/not-found.scss";
+import "../styles/_not-found.scss";
 import { Link } from "react-router";
 
 export default function NotFoundRoute() {
